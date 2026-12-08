@@ -604,14 +604,48 @@
     0 0 0 38px rgb(116 230 217 / 4%);
 }
 
-.zozenLetter {
+.zozenWordmark {
   position: relative;
   z-index: 1;
-  margin-top: -12px;
-  font-size: 132px;
-  font-weight: 570;
-  letter-spacing: -0.14em;
+  margin-top: -10px;
+  color: #f0eaff;
+  font-size: clamp(68px, 8vw, 100px);
+  font-weight: 680;
+  letter-spacing: -0.095em;
   line-height: 1;
+  text-shadow: 0 0 36px rgb(170 145 255 / 27%);
+}
+
+.zozenMagnifier {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: calc(50% - 84px);
+  width: 74px;
+  height: 74px;
+  border: 2px solid #a995ff;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 34% 30%, rgb(226 218 255 / 36%), transparent 36%),
+    rgb(126 99 208 / 17%);
+  box-shadow:
+    0 0 0 7px rgb(170 145 255 / 9%),
+    0 0 30px rgb(170 145 255 / 31%),
+    inset 0 0 24px rgb(116 230 217 / 16%);
+  transform: translateY(-57%);
+}
+
+.zozenMagnifier::after {
+  position: absolute;
+  right: -30px;
+  bottom: -15px;
+  width: 48px;
+  height: 9px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #a995ff, #74e6d9);
+  box-shadow: 0 0 18px rgb(116 230 217 / 35%);
+  content: "";
+  transform: rotate(45deg);
 }
 
 .zozenLabel {
