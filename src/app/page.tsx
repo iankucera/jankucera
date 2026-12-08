@@ -26,7 +26,7 @@ export default function Home() {
             SLOVENSKO
           </p>
           <h1 id="hero-title">
-            Premieňam nápady
+            Premieňam nápady{" "}
             <br className={styles.heroBreak} />
             na <span className={styles.highlight}>funkčné weby.</span>
           </h1>
