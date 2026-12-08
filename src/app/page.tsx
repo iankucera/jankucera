@@ -27,7 +27,7 @@ export default function Home() {
           </p>
           <h1 id="hero-title">
             Premieňam nápady
-            <br />
+            <br className={styles.heroBreak} />
             na <span className={styles.highlight}>funkčné weby.</span>
           </h1>
           <p className={styles.heroDescription}>
@@ -68,14 +68,16 @@ export default function Home() {
               <span className={styles.codePurple}>const</span>
               <span className={styles.codeWhite}> backend</span>
               <span className={styles.codeMuted}> = </span>
-              <span className={styles.codeGreen}>&quot;PHP&quot;</span>
+              <span className={styles.codeGreen}>&quot;TypeScript + PHP&quot;</span>
             </div>
             <div className={styles.codeLine}>
               <span className={styles.codeNumber}>03</span>
               <span className={styles.codePurple}>const</span>
-              <span className={styles.codeWhite}> data</span>
+              <span className={styles.codeWhite}> database</span>
               <span className={styles.codeMuted}> = </span>
-              <span className={styles.codeGreen}>&quot;MySQL&quot;</span>
+              <span className={styles.codeGreen}>
+                &quot;Neon/PostgreSQL + MySQL&quot;
+              </span>
             </div>
             <div className={styles.codeDivider} />
             <p className={styles.codeComment}>
@@ -97,12 +99,12 @@ export default function Home() {
           <div>
             <p className={styles.sectionKicker}>01 / VYBRANÉ PROJEKTY</p>
             <h2 id="projects-title">
-              Veci, ktoré <span>práve vznikajú.</span>
+              Projekty, ktoré <span>ďalej rastú.</span>
             </h2>
           </div>
           <p className={styles.sectionIntro}>
-            Dva nové projekty. Každý s vlastným nápadom, oba postavené s chuťou
-            robiť web lepšie.
+            Oba projekty sú online a stále sa vyvíjajú. Pozri si ich aktuálnu
+            podobu.
           </p>
         </div>
 
@@ -111,7 +113,7 @@ export default function Home() {
             <div className={styles.projectCardTop}>
               <span className={styles.projectIndex}>PROJEKT / 01</span>
               <span className={styles.projectStatus}>
-                <i /> Vo vývoji
+                <i /> Online · vo vývoji
               </span>
             </div>
             <div className={styles.pulseArtwork} aria-hidden="true">
@@ -145,9 +147,18 @@ export default function Home() {
               <div>
                 <h3>PulseFlippers</h3>
                 <p>
-                  Nový digitálny projekt, ktorý je momentálne vo vývoji. Viac
-                  detailov a ukážok už čoskoro.
+                  Sleduje vývoj cien Pokémon kariet, Counter-Strike skinov a
+                  LEGO stavebníc. Projekt beží na Verceli a ďalej sa rozvíja.
                 </p>
+                <a
+                  className={styles.projectLink}
+                  href="https://pulseflippers.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Otvoriť PulseFlippers v novej karte"
+                >
+                  Navštíviť projekt <span aria-hidden="true">↗</span>
+                </a>
               </div>
             </div>
           </article>
@@ -156,22 +167,31 @@ export default function Home() {
             <div className={styles.projectCardTop}>
               <span className={styles.projectIndex}>PROJEKT / 02</span>
               <span className={styles.projectStatus}>
-                <i /> Vo vývoji
+                <i /> Online · vo vývoji
               </span>
             </div>
             <div className={styles.zozenArtwork} aria-hidden="true">
               <span className={styles.zozenSun} />
               <span className={styles.zozenLetter}>z.</span>
-              <span className={styles.zozenLabel}>NÁPAD → REALITA</span>
+              <span className={styles.zozenLabel}>BAZÁR PRE HĽADAJÚCICH</span>
               <span className={styles.zozenGrid} />
             </div>
             <div className={styles.projectInfo}>
               <div>
                 <h3>Zožeň</h3>
                 <p>
-                  Webový projekt Zožeň je v príprave. Priebežne doplním ďalšie
-                  informácie, keď bude pripravený na predstavenie.
+                  Opačný bazár pre ľudí, ktorí niečo zháňajú — nie iba pre
+                  tých, ktorí predávajú. Projekt je online a ďalej sa vyvíja.
                 </p>
+                <a
+                  className={styles.projectLink}
+                  href="https://zozen.sk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Otvoriť Zožeň v novej karte"
+                >
+                  Navštíviť projekt <span aria-hidden="true">↗</span>
+                </a>
               </div>
             </div>
           </article>
@@ -204,17 +224,27 @@ export default function Home() {
             </div>
             <div>
               <span className={styles.stackNumber}>02</span>
-              <strong>PHP</strong>
+              <strong>TypeScript</strong>
               <span>Backend</span>
             </div>
             <div>
               <span className={styles.stackNumber}>03</span>
+              <strong>Neon</strong>
+              <span>PostgreSQL</span>
+            </div>
+            <div>
+              <span className={styles.stackNumber}>04</span>
+              <strong>PHP</strong>
+              <span>Backend</span>
+            </div>
+            <div>
+              <span className={styles.stackNumber}>05</span>
               <strong>MySQL</strong>
-              <span>Dáta</span>
+              <span>Databáza</span>
             </div>
           </div>
           <p className={styles.hostingNote}>
-            Jednoduché nasadenie na Websupporte. Pripravené na ďalší rast.
+            Osobná stránka na Websupporte · PulseFlippers na Verceli.
           </p>
         </div>
       </section>

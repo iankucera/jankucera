@@ -14,7 +14,7 @@ npm run dev
 npm run build
 ```
 
-Build vytvorí priečinok `out/`. Jeho obsah nahraj do webového priestoru Websupportu. Stránka zatiaľ nepotrebuje PHP ani MySQL za behu; sú súčasťou plánovaného stacku pre backendové funkcie, keď pribudnú.
+Build vytvorí priečinok `out/`. Jeho obsah nahraj do webového priestoru Websupportu. Osobná stránka je zatiaľ statický export; v projektoch používam Next.js, TypeScript, PHP, Neon/PostgreSQL a MySQL.
 
 ## Automatické nasadenie
 

@@ -1,7 +1,7 @@
 :root {
   --font-sans: Arial, Helvetica, sans-serif;
   --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-  color-scheme: light;
+  color-scheme: dark;
   scroll-behavior: smooth;
 }
 
@@ -16,11 +16,28 @@ body {
 }
 
 body {
-  background: #f4f5ef;
-  color: #1d2722;
+  position: relative;
+  background:
+    radial-gradient(ellipse at 14% 12%, rgb(103 76 185 / 15%), transparent 34rem),
+    radial-gradient(ellipse at 86% 37%, rgb(36 149 159 / 9%), transparent 35rem),
+    #090a10;
+  color: #f4f5fa;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+body::before {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  background-image:
+    linear-gradient(rgb(180 190 220 / 3%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(180 190 220 / 3%) 1px, transparent 1px);
+  background-size: 56px 56px;
+  content: "";
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 88%);
+  pointer-events: none;
 }
 
 a {
@@ -29,12 +46,12 @@ a {
 }
 
 ::selection {
-  background: #c8f36a;
-  color: #1d2722;
+  background: #a78bfa;
+  color: #090a10;
 }
 
 :focus-visible {
-  outline: 2px solid #6f963e;
+  outline: 2px solid #8cecdf;
   outline-offset: 4px;
 }
 
