@@ -172,7 +172,8 @@ export default function Home() {
             </div>
             <div className={styles.zozenArtwork} aria-hidden="true">
               <span className={styles.zozenSun} />
-              <span className={styles.zozenLetter}>z.</span>
+              <span className={styles.zozenWordmark}>zožeň</span>
+              <span className={styles.zozenMagnifier} />
               <span className={styles.zozenLabel}>BAZÁR PRE HĽADAJÚCICH</span>
               <span className={styles.zozenGrid} />
             </div>
