@@ -262,9 +262,6 @@ export default function Home() {
             Napíšte mi pár riadkov o vašom projekte, termíne alebo cieľoch.
             Ozvem sa späť e-mailom.
           </p>
-          <a className={styles.emailLink} href="mailto:jk@jankucera.sk">
-            jk@jankucera.sk <span aria-hidden="true">↗</span>
-          </a>
         </div>
 
         <ContactForm />

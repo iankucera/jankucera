@@ -838,19 +838,6 @@
   line-height: 1.8;
 }
 
-.emailLink {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  color: #82e6da;
-  font-size: 13px;
-  font-weight: 650;
-}
-
-.emailLink span {
-  font-size: 16px;
-}
-
 .contactForm {
   display: grid;
   gap: 18px;
