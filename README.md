@@ -14,7 +14,7 @@ npm run dev
 npm run build
 ```
 
-Build vytvorí priečinok `out/`. Jeho obsah nahraj do webového priestoru Websupportu. Stránka je statický export, kontaktný formulár odosiela správy cez vlastný PHP skript `contact.php` v priečinku `public/`; hosting preto musí podporovať PHP a odosielanie cez `mail()`.
+Build vytvorí priečinok `out/`. Jeho obsah nahraj do webového priestoru Websupportu. Stránka je statický export, kontaktný formulár odosiela správy cez vlastný PHP skript `contact.php` v priečinku `public/`; hosting preto musí podporovať PHP a odosielanie cez `mail()`. Formulár má skryté honeypot pole a limit troch správ z jednej IP adresy za 15 minút. E-mailová adresa sa návštevníkom nezobrazuje.
 
 ## Automatické nasadenie
 
