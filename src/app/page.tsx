@@ -1,4 +1,5 @@
 import styles from "./page.module.css";
+import ContactForm from "./ContactForm";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
           <a href="#projekty">Projekty</a>
           <a href="#o-mne">O mne</a>
           <a href="#stack">Technológie</a>
+          <a href="#kontakt">Kontakt</a>
         </nav>
         <a className={styles.headerLink} href="#projekty">
           Pozrieť projekty <span aria-hidden="true">↘</span>
@@ -248,6 +250,24 @@ export default function Home() {
             Osobná stránka na Websupporte · PulseFlippers na Verceli.
           </p>
         </div>
+      </section>
+
+      <section id="kontakt" className={styles.contact} aria-labelledby="contact-title">
+        <div className={styles.contactIntro}>
+          <p className={styles.sectionKicker}>03 / KONTAKT</p>
+          <h2 id="contact-title">
+            Máte nápad? <span>Poďme ho rozpracovať.</span>
+          </h2>
+          <p>
+            Napíšte mi pár riadkov o vašom projekte, termíne alebo cieľoch.
+            Ozvem sa späť e-mailom.
+          </p>
+          <a className={styles.emailLink} href="mailto:jk@jankucera.sk">
+            jk@jankucera.sk <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <ContactForm />
       </section>
 
       <footer className={styles.footer}>
